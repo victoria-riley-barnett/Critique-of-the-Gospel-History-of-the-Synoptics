@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">2</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">382015bd-07bc-42eb-ae9b-929fdf851012</dc:identifier>
+        <dc:title>Critique of the Gospel History of the Synoptics</dc:title>
+        <dc:creator opf:file-as="Bauer, Bruno" opf:role="aut">Bruno Bauer</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.11.1) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2025-09-28T07:00:00+00:00</dc:date>
+        <dc:description>&lt;div&gt;
+&lt;p&gt;https://vridar.org/bruno-bauer-six-works-translated-into-english/bruno-bauer-critique-of-the-gospel-narrative-synoptics/&lt;/p&gt;&lt;/div&gt;</dc:description>
+        <dc:publisher>Victoria Barnett; Vridar.org</dc:publisher>
+        <dc:language>eng</dc:language>
+        <meta name="calibre:timestamp" content="2025-09-28T19:43:32.277173+00:00"/>
+        <meta name="calibre:title_sort" content="Critique of the Gospel History of the Synoptics"/>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="Critique of the Gospel History of the Synoptics - Bruno Bauer.jpg"/>
+    </guide>
+</package>
